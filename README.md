@@ -1,9 +1,11 @@
-# MacAppKit 3D — original 3D print files
+# MacAppKit 3D — 93 original 3D print files
 
-**Shop page:** https://hoanghoang290393.github.io/macappkit-3d/
+**Shop & previews:** https://hoanghoang290393.github.io/macappkit-3d/
 
-Holiday Light & Ornament Pack — 6 original models (STL + 3MF): Moon Phase Votive, Octagon Snowflake Lantern, Swirl Ribbed Bauble, Twisted Mini Christmas Tree, Lunar New Year Lantern Ornament, Plum Blossom Ornament. **[$4 on Polar](https://buy.polar.sh/polar_cl_HcifZbZQM7sdeSFV0kQMZYjuc99wdH8P0a3XR044fPm)**
+93 models designed from scratch, STL + 3MF for each: vases, planters, lanterns, Christmas and Lunar New Year ornaments, desk gear, kitchen tools, drawer organizers, print-in-place toys, tabletop games, keychains, gifts and cute critters.
 
-Free sample: [Six-Arm Snowflake Ornament STL](docs/free/p024-snowflake-ornament.stl) · [3MF](docs/free/p024-snowflake-ornament.3mf)
+- **All 93 models — [$19](https://buy.polar.sh/polar_cl_TZba9qmd3zeLhM78b2gQ58mBS44lvex67U4ah2XU5u0)**
+- 13 themed packs — $5 each (links on the shop page)
+- Free: [snowflake ornament](docs/free/p024-snowflake-ornament.stl), [rounded D6](docs/free/p065-rounded-d6.stl), [wave keychain](docs/free/p073-wave-keychain.stl) (3MF next to each)
 
-Every mesh is closed and manifold with consistent normals, walls ≥ 1.2 mm, millimetre units, fits a 220 × 220 mm bed. Designs are modelled from scratch with scripted Blender (built with Claude). License: print and sell physical prints; don't redistribute the files.
+Every mesh is closed and manifold with consistent normals (checked by an independent STL edge test), walls ≥ 1.2 mm, millimetre units, each part fits a 220 × 220 mm bed. License: print and sell physical prints; don't redistribute the files. Made by MacAppKit with scripted Blender modelling (built with Claude).
