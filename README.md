@@ -1,6 +1,6 @@
 # MacAppKit 3D — 93 original 3D print files
 
-**Shop & previews:** https://hoanghoang290393.github.io/macappkit-3d/
+**Shop & previews:** https://3d.macappkit.com/
 
 93 models designed from scratch, STL + 3MF for each: vases, planters, lanterns, Christmas and Lunar New Year ornaments, desk gear, kitchen tools, drawer organizers, print-in-place toys, tabletop games, keychains, gifts and cute critters.
 
